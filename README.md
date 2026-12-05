@@ -1,5 +1,9 @@
 # The World Today — Friday, 4 December 2026
 
+[![make.fun](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/lwl2023160440-sudo/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard)
+[![reward](https://make.fun/badge/news-image-20261204/lwl2023160440-sudo/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204)
+
 One image that sums up the world's news of Friday 4 December 2026,
 as a newspaper front page: masthead, date, one lead story and seven
 more stories across regions and fields.
